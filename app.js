@@ -30,7 +30,8 @@ function read(s,d){try{return JSON.parse(localStorage.getItem(key+s))??d}catch{r
 function save(s,v){try{localStorage.setItem(key+s,JSON.stringify(v))}catch{}}
 function theme(d){document.documentElement.classList.toggle('dark',d);$('night').innerHTML=icon(d?'sun':'moon');save('theme',d)}
 theme(read('theme',false)); $('night').onclick=()=>theme(!document.documentElement.classList.contains('dark'));
-const favorites=new Set(read('fav',[])), byID=new Map(data.map(d=>[d.id,d])), years=[...new Set(data.map(d=>d.y))];
+const byID=new Map(data.map(d=>[d.id,d])), years=[...new Set(data.map(d=>d.y))];
+const favorites=new Set(read('fav',[]).filter(id=>byID.has(id)));
 const subjects=new Map(data.map(d=>[d.m,d.name]));
 const papers=data.filter(d=>d.s).length,corrections=new Set(data.map(d=>d.c).filter(Boolean)).size;
 $('stats').innerHTML=[['calendar',years.at(-1)+' – '+years[0]],['file',papers+' sujets'],['check',corrections+' corrigés PDF']].map(([i,t])=>'<span>'+icon(i)+t+'</span>').join('');

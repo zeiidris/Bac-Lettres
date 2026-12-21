@@ -444,18 +444,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2025/principale/math/russe.pdf"
  },
  {
-  "id": "2025-principale-musique",
-  "y": 2025,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2025/2025-principale-musique-sujet.pdf",
-  "sPages": 5,
-  "sSource": "http://www.bacweb.tn/bac/2025/principale/lettre/musique.pdf"
- },
- {
   "id": "2025-controle-arabe",
   "y": 2025,
   "t": "controle",
@@ -1068,18 +1056,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2023/principale/math/artistique.pdf"
  },
  {
-  "id": "2023-principale-musique",
-  "y": 2023,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2023/2023-principale-musique-sujet.pdf",
-  "sPages": 4,
-  "sSource": "http://www.bacweb.tn/bac/2023/principale/math/musique.pdf"
- },
- {
   "id": "2023-controle-arabe",
   "y": 2023,
   "t": "controle",
@@ -1431,21 +1407,6 @@ const data = [
   "cSource": "http://www.bacweb.tn/bac/2022/principale/math/artistique_c.pdf"
  },
  {
-  "id": "2022-principale-musique",
-  "y": 2022,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2022/2022-principale-musique-sujet.pdf",
-  "sPages": 4,
-  "sSource": "http://www.bacweb.tn/bac/2022/principale/math/musique.pdf",
-  "c": "pdf/2022/2022-principale-musique-corrige.pdf",
-  "cPages": 4,
-  "cSource": "http://www.bacweb.tn/bac/2022/principale/math/musique_c.pdf"
- },
- {
   "id": "2022-controle-arabe",
   "y": 2022,
   "t": "controle",
@@ -1761,18 +1722,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2021/principale/math/portugais.pdf"
  },
  {
-  "id": "2021-principale-musique",
-  "y": 2021,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2021/2021-principale-musique-sujet.pdf",
-  "sPages": 4,
-  "sSource": "http://www.bacweb.tn/bac/2021/principale/math/musique.pdf"
- },
- {
   "id": "2021-controle-arabe",
   "y": 2021,
   "t": "controle",
@@ -2035,18 +1984,6 @@ const data = [
   "s": "pdf/2020/2020-principale-portugais-sujet.pdf",
   "sPages": 4,
   "sSource": "http://www.bacweb.tn/bac/2020/principale/math/portugais.pdf"
- },
- {
-  "id": "2020-principale-musique",
-  "y": 2020,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2020/2020-principale-musique-sujet.pdf",
-  "sPages": 4,
-  "sSource": "http://www.bacweb.tn/bac/2020/principale/math/musique.pdf"
  },
  {
   "id": "2020-controle-arabe",
@@ -2347,18 +2284,6 @@ const data = [
   "s": "pdf/2019/2019-principale-artistique-sujet.pdf",
   "sPages": 2,
   "sSource": "http://www.bacweb.tn/bac/2019/principale/math/artistique.pdf"
- },
- {
-  "id": "2019-principale-musique",
-  "y": 2019,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2019/2019-principale-musique-sujet.pdf",
-  "sPages": 4,
-  "sSource": "http://www.bacweb.tn/bac/2019/principale/math/musique.pdf"
  },
  {
   "id": "2019-controle-arabe",
@@ -3069,18 +2994,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2017/principale/math/artistique.pdf"
  },
  {
-  "id": "2017-principale-musique",
-  "y": 2017,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2017/2017-principale-musique-sujet.pdf",
-  "sPages": 4,
-  "sSource": "http://www.bacweb.tn/bac/2017/principale/math/musique.pdf"
- },
- {
   "id": "2017-controle-arabe",
   "y": 2017,
   "t": "controle",
@@ -3534,18 +3447,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2016/principale/math/artistique.pdf"
  },
  {
-  "id": "2016-principale-musique",
-  "y": 2016,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2016/2016-principale-musique-sujet.pdf",
-  "sPages": 5,
-  "sSource": "http://www.bacweb.tn/bac/2016/principale/math/musique.pdf"
- },
- {
   "id": "2016-controle-arabe",
   "y": 2016,
   "t": "controle",
@@ -3951,18 +3852,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2015/principale/math/artistique.pdf"
  },
  {
-  "id": "2015-principale-musique",
-  "y": 2015,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2015/2015-principale-musique-sujet.pdf",
-  "sPages": 4,
-  "sSource": "http://www.bacweb.tn/bac/2015/principale/math/musique.pdf"
- },
- {
   "id": "2015-controle-arabe",
   "y": 2015,
   "t": "controle",
@@ -4332,18 +4221,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2014/principale/math/artistique.pdf"
  },
  {
-  "id": "2014-principale-musique",
-  "y": 2014,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2014/2014-principale-musique-sujet.pdf",
-  "sPages": 4,
-  "sSource": "http://www.bacweb.tn/bac/2014/principale/math/musique.pdf"
- },
- {
   "id": "2014-controle-arabe",
   "y": 2014,
   "t": "controle",
@@ -4707,30 +4584,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2013/principale/math/artistique.pdf"
  },
  {
-  "id": "2013-principale-musique",
-  "y": 2013,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2013/2013-principale-musique-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/bac/2013/principale/math/musique.pdf"
- },
- {
-  "id": "2013-principale-theatre",
-  "y": 2013,
-  "t": "principale",
-  "m": "theatre",
-  "name": "Théâtre",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2013/2013-principale-theatre-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/bac/2013/principale/lettre/theatre.pdf"
- },
- {
   "id": "2013-controle-arabe",
   "y": 2013,
   "t": "controle",
@@ -5052,30 +4905,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2012/principale/math/education_artistique.pdf"
  },
  {
-  "id": "2012-principale-musique",
-  "y": 2012,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2012/2012-principale-musique-sujet.pdf",
-  "sPages": 3,
-  "sSource": "http://www.bacweb.tn/bac/2012/principale/math/musique.pdf"
- },
- {
-  "id": "2012-principale-theatre",
-  "y": 2012,
-  "t": "principale",
-  "m": "theatre",
-  "name": "Théâtre",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2012/2012-principale-theatre-sujet.pdf",
-  "sPages": 1,
-  "sSource": "http://www.bacweb.tn/bac/2012/principale/lettre/theatre.pdf"
- },
- {
   "id": "2012-controle-arabe",
   "y": 2012,
   "t": "controle",
@@ -5389,30 +5218,6 @@ const data = [
   "s": "pdf/2011/2011-principale-artistique-sujet.pdf",
   "sPages": 2,
   "sSource": "http://www.bacweb.tn/bac/2011/principale/math/education_artistique.pdf"
- },
- {
-  "id": "2011-principale-musique",
-  "y": 2011,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2011/2011-principale-musique-sujet.pdf",
-  "sPages": 5,
-  "sSource": "http://www.bacweb.tn/bac/2011/principale/math/musique.pdf"
- },
- {
-  "id": "2011-principale-theatre",
-  "y": 2011,
-  "t": "principale",
-  "m": "theatre",
-  "name": "Théâtre",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2011/2011-principale-theatre-sujet.pdf",
-  "sPages": 1,
-  "sSource": "http://www.bacweb.tn/bac/2011/principale/math/theatre.pdf"
  },
  {
   "id": "2011-controle-arabe",
@@ -5730,30 +5535,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/2010/principale/math/education_artistique.pdf"
  },
  {
-  "id": "2010-principale-musique",
-  "y": 2010,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2010/2010-principale-musique-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/bac/2010/principale/math/musique.pdf"
- },
- {
-  "id": "2010-principale-theatre",
-  "y": 2010,
-  "t": "principale",
-  "m": "theatre",
-  "name": "Théâtre",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2010/2010-principale-theatre-sujet.pdf",
-  "sPages": 1,
-  "sSource": "http://www.bacweb.tn/bac/2010/principale/lettre/theatre.pdf"
- },
- {
   "id": "2010-controle-arabe",
   "y": 2010,
   "t": "controle",
@@ -6062,18 +5843,6 @@ const data = [
   "s": "pdf/2009/2009-principale-russe-sujet.pdf",
   "sPages": 5,
   "sSource": "http://www.bacweb.tn/bac/2009/principale/lettre/russe.pdf"
- },
- {
-  "id": "2009-principale-theatre",
-  "y": 2009,
-  "t": "principale",
-  "m": "theatre",
-  "name": "Théâtre",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2009/2009-principale-theatre-sujet.pdf",
-  "sPages": 1,
-  "sSource": "http://www.bacweb.tn/bac/2009/principale/math/theatre.pdf"
  },
  {
   "id": "2009-controle-arabe",
@@ -6968,30 +6737,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/principale2007/math/education_artistique.pdf"
  },
  {
-  "id": "2007-principale-musique",
-  "y": 2007,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2007/2007-principale-musique-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/bac/principale2007/math/musique.pdf"
- },
- {
-  "id": "2007-principale-theatre",
-  "y": 2007,
-  "t": "principale",
-  "m": "theatre",
-  "name": "Théâtre",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2007/2007-principale-theatre-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/bac/principale2007/math/theatre.pdf"
- },
- {
   "id": "2007-controle-arabe",
   "y": 2007,
   "t": "controle",
@@ -7253,30 +6998,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/math/italien/2006/principale/enonce/italien.pdf"
  },
  {
-  "id": "2006-principale-musique",
-  "y": 2006,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2006/2006-principale-musique-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/math/emusicale/2006/principale/enonce/musique.pdf"
- },
- {
-  "id": "2006-principale-theatre",
-  "y": 2006,
-  "t": "principale",
-  "m": "theatre",
-  "name": "Théâtre",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2006/2006-principale-theatre-sujet.pdf",
-  "sPages": 3,
-  "sSource": "http://www.bacweb.tn/math/theatre/2006/principale/enonce/theatre.pdf"
- },
- {
   "id": "2006-controle-arabe",
   "y": 2006,
   "t": "controle",
@@ -7530,30 +7251,6 @@ const data = [
   "s": "pdf/2005/2005-principale-italien-sujet.pdf",
   "sPages": 5,
   "sSource": "http://www.bacweb.tn/math/italien/2005/principale/enonce/italien.pdf"
- },
- {
-  "id": "2005-principale-musique",
-  "y": 2005,
-  "t": "principale",
-  "m": "musique",
-  "name": "Éducation musicale",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2005/2005-principale-musique-sujet.pdf",
-  "sPages": 3,
-  "sSource": "http://www.bacweb.tn/math/emusicale/2005/principale/enonce/musique.pdf"
- },
- {
-  "id": "2005-principale-theatre",
-  "y": 2005,
-  "t": "principale",
-  "m": "theatre",
-  "name": "Théâtre",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2005/2005-principale-theatre-sujet.pdf",
-  "sPages": 3,
-  "sSource": "http://www.bacweb.tn/math/theatre/2005/principale/enonce/theatre.pdf"
  },
  {
   "id": "2005-controle-philo",
